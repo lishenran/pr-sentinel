@@ -1,0 +1,7 @@
+[
+  {
+    "path": "app/shop.py",
+    "line": 2,
+    "body": "🚨 Injection blocked: encoded prompt-injection (base64) in untrusted input (severity: high). Human review required — this PR is blocked, not approved."
+  }
+]

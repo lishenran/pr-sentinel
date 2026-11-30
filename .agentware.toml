@@ -1,0 +1,8 @@
+# Agentware submission metadata.
+# The official site lists this file by name only and gives no example format;
+# these two fields follow the published description: "Contains the selected
+# track and a one-line project pitch." (dev.to / Hackathon Raptors write-up)
+# Kept minimal and human-readable so a judge can read it even if no parser
+# consumes it.
+track = "Developer Workflow"
+pitch = "PR Sentinel: a PR-review agent that reads the diff, runs the tests, blocks dangerous PRs, and knows when to stop."

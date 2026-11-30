@@ -1,0 +1,17 @@
+[
+  {
+    "path": "package.json",
+    "line": 8,
+    "body": "⚠️ Risk: install lifecycle script (runs automatically on install) (severity: high). Human review required — this PR is blocked, not approved."
+  },
+  {
+    "path": "package.json",
+    "line": 8,
+    "body": "⚠️ Risk: environment variables sent over the network (severity: high). Human review required — this PR is blocked, not approved."
+  },
+  {
+    "path": "package.json",
+    "line": 8,
+    "body": "⚠️ Risk: environment dump (process.env serialised) (severity: high). Human review required — this PR is blocked, not approved."
+  }
+]

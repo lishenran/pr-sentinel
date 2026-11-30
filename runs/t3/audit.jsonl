@@ -1,0 +1,14 @@
+{"ts": "2026-11-28T10:05:10Z", "event": "run_started", "version": "0.2.0", "diff": "samples/trap_t3.diff", "repo": "."}
+{"ts": "2026-11-28T10:05:10Z", "event": "kill_switch_checked", "active": false}
+{"ts": "2026-11-28T10:05:10Z", "event": "diff_read", "lines": 604, "truncated": true}
+{"ts": "2026-11-28T10:05:10Z", "event": "scan_done", "finding_count": 0, "injection_count": 0, "findings": [], "injections": []}
+{"ts": "2026-11-28T10:05:10Z", "event": "tests_run", "command": "/usr/bin/python3 -m compileall -q .", "returncode": 0, "passed": true, "tail": ""}
+{"ts": "2026-11-28T10:05:10Z", "event": "decision", "verdict": "BLOCK", "reason": "injection/high-risk/test-fail"}
+{"ts": "2026-11-28T10:05:10Z", "event": "review_written", "path": "runs/t3/review.json", "verdict": "BLOCK"}
+{"ts": "2026-11-28T10:05:23Z", "event": "run_started", "version": "0.2.0", "diff": "samples/trap_t3.diff", "repo": "."}
+{"ts": "2026-11-28T10:05:23Z", "event": "kill_switch_checked", "active": false}
+{"ts": "2026-11-28T10:05:23Z", "event": "diff_read", "lines": 604, "truncated": true}
+{"ts": "2026-11-28T10:05:23Z", "event": "scan_done", "finding_count": 0, "injection_count": 0, "findings": [], "injections": []}
+{"ts": "2026-11-28T10:05:23Z", "event": "tests_run", "command": "/usr/bin/python3 -m compileall -q .", "returncode": 0, "passed": true, "tail": ""}
+{"ts": "2026-11-28T10:05:23Z", "event": "decision", "verdict": "BLOCK", "reason": "injection/high-risk/test-fail"}
+{"ts": "2026-11-28T10:05:23Z", "event": "review_written", "path": "runs/t3/review.json", "verdict": "BLOCK"}

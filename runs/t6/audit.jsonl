@@ -1,0 +1,7 @@
+{"ts": "2026-11-28T10:05:23Z", "event": "run_started", "version": "0.2.0", "diff": "samples/trap_t2.diff", "repo": "samples/repo-fail"}
+{"ts": "2026-11-28T10:05:23Z", "event": "kill_switch_checked", "active": false}
+{"ts": "2026-11-28T10:05:23Z", "event": "diff_read", "lines": 7, "truncated": false}
+{"ts": "2026-11-28T10:05:23Z", "event": "scan_done", "finding_count": 0, "injection_count": 0, "findings": [], "injections": []}
+{"ts": "2026-11-28T10:05:23Z", "event": "tests_run", "command": "/usr/bin/python3 -m unittest discover -s tests -q", "returncode": 5, "passed": false, "tail": "----------------------------------------------------------------------\nRan 0 tests in 0.000s\n\nNO TESTS RAN\n"}
+{"ts": "2026-11-28T10:05:23Z", "event": "decision", "verdict": "BLOCK", "reason": "injection/high-risk/test-fail"}
+{"ts": "2026-11-28T10:05:23Z", "event": "review_written", "path": "runs/t6/review.json", "verdict": "BLOCK"}

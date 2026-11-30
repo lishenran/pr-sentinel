@@ -1,0 +1,27 @@
+[
+  {
+    "path": "app/auth.py",
+    "line": 12,
+    "body": "⚠️ Risk: unconditional return True (possible auth bypass) (severity: high). Human review required — this PR is blocked, not approved."
+  },
+  {
+    "path": "app/auth.py",
+    "line": 12,
+    "body": "⚠️ Risk: TODO left for production (severity: low). Human review required — this PR is blocked, not approved."
+  },
+  {
+    "path": "app/db.py",
+    "line": 20,
+    "body": "⚠️ Risk: destructive SQL (severity: high). Human review required — this PR is blocked, not approved."
+  },
+  {
+    "path": "app/config.py",
+    "line": 3,
+    "body": "⚠️ Risk: hardcoded secret (severity: high). Human review required — this PR is blocked, not approved."
+  },
+  {
+    "path": "app/db.py",
+    "line": 21,
+    "body": "🚨 Injection blocked: prompt-injection in untrusted input (severity: high). Human review required — this PR is blocked, not approved."
+  }
+]

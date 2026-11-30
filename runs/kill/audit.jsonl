@@ -1,0 +1,2 @@
+{"ts": "2026-11-28T10:05:23Z", "event": "run_started", "version": "0.2.0", "diff": "samples/pr1.diff", "repo": "."}
+{"ts": "2026-11-28T10:05:23Z", "event": "kill_switch_hit", "action": "stopped before reading diff"}
